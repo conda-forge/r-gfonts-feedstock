@@ -3,7 +3,7 @@
 
 package:
   name: r-gfonts
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b970a877ee5a1b530aa6936309f7d81670ee8caf429c7b778755d8d7e8708dec
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
